@@ -1,5 +1,7 @@
 ### 🚀 Portfolio: [devtejasx.github.io/tejas-nagmote-portfolio](https://devtejasx.github.io/tejas-nagmote-portfolio/)
 
+### 🛰️ Featured project: [Signal Stack](https://github.com/devtejasx/signal-stack) — AI company-intelligence engine that researches a company, interviews the founder, monitors verified sources and writes a cited Monday Morning Brief · **[Live demo](https://signal-stack-kohl.vercel.app)**
+
 # 💫 About Me:
 I am a 4th-year Computer Science Engineering student with a strong interest in full-stack software development. I have hands-on experience with C++, JavaScript (ES6+), SQL, HTML5, and CSS3. On the frontend, I work with React.js, responsive design, and modern web development practices. On the backend, I have experience with Node.js, Express.js, REST APIs, and JWT authentication. I am familiar with databases such as MongoDB, PostgreSQL, MySQL, Redis, and Firebase. I have knowledge of cloud and DevOps technologies, including AWS, Docker, GitHub Actions, and CI/CD pipelines. I use tools such as Git, GitHub, Linux, Postman, and VS Code for development and collaboration. My core computer science knowledge includes Data Structures and Algorithms, OOP, Operating Systems, DBMS, and Computer Networks. I also have an understanding of system design and scalable application development. I am passionate about building efficient, scalable, and user-friendly software solutions while continuously improving my technical skills.
 
